@@ -1,6 +1,6 @@
 # MKG tray cover — 30-egg tray
 
-Printed cover (top face) for the 30-egg retail tray, one design per grade. The grade
+Printed **paper** cover (top face) for the 30-egg retail tray, one design per grade. The grade
 is colour-coded across the whole lower field, so a shelf reads by colour first, the
 same way shoppers already shop egg trays.
 
@@ -30,6 +30,6 @@ same way shoppers already shop egg trays.
 
 1. **Measure the tray.** 300 × 300 mm is the usual 30-egg face, but trays vary. Ask the printer for their dieline (bag or sleeve, gussets, seal area) and move the artwork onto it.
 2. **Check the nutrition values.** They are typical values for whole raw hen's egg per 100 g, not lab results for MKG eggs. Confirm them, and any required label wording, with the Lesotho labelling authority.
-3. **Barcode.** Replace the dashed placeholder with real EAN-13 codes from GS1, one per grade.
+3. **Barcode.** Get one EAN-13 number per grade from GS1 (GS1 South Africa serves the region). Send the printer the four 13-digit numbers. They, or we, generate the bars at 100 % size (37.3 × 25.9 mm, so the dashed box is grown to fit), black on the white panel, and check them with a barcode verifier on the proof.
 4. **Weight bands.** These follow the usual Southern African grading. The site lists no Extra Large (59 – 66 g), so there is no XL cover. Add a grade in `build.py` if you need one.
-5. **Colour proof.** Ask for a printed proof on the actual film. Clear film needs a white underprint behind the whole face.
+5. **Paper proof.** Ask for a printed proof on the actual paper stock. Uncoated paper prints colours duller and softer than these previews. A coated or varnished stock holds up better to fridge condensation.
