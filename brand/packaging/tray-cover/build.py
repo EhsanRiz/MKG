@@ -42,6 +42,10 @@ HEN = ("M4 30L16 24C16 17 20 10 24 16C26 9 31 9 33 16C36 12 42 13 42 20C46 26 46
        "C86 34 96 20 108 12C100 24 96 32 95 40C104 42 110 46 114 54C108 62 104 70 98 78C86 88 56 92 34 86"
        "C24 82 20 74 20 64C20 52 18 44 17 38C17 36 16 35 16 34ZM29.6 25a2.6 2.6 0 11-5.2 0 2.6 2.6 0 015.2 0z")
 
+# Full-size EAN-13 (GS1 100 % magnification), quiet zones included.
+BC_W, BC_H = 37.29, 25.93
+BC_X, BC_Y = 237 + (45 - BC_W) / 2, 262 + (34 - BC_H) / 2
+
 PHONE, WEB, EMAIL = "+266 6288 9999", "mkgeggs.com", "phakisi@mkgeggs.com"
 
 DISPLAY = "Cormorant Garamond, Garamond, serif"
@@ -145,23 +149,25 @@ def cover(g):
   {t(252, 222, g["code"], 24, DISPLAY, WHITE, "middle")}
   {t(252, 201.5, "GRADE", 2.8, BODY, accent, "middle", 1)}
 
-  <line x1="22" y1="262" x2="282" y2="262" stroke="{accent}" stroke-width="0.4" stroke-opacity="0.7"/>
+  <line x1="22" y1="258" x2="282" y2="258" stroke="{accent}" stroke-width="0.4" stroke-opacity="0.7"/>
 
   <!-- ── Footer: contacts, storage, date + barcode boxes ── -->
-  {t(22, 271, f"{PHONE}   ·   {WEB}   ·   {EMAIL}", 3.5, BODY, WHITE, extra='font-feature-settings="\'tnum\'"')}
-  {t(22, 277.5, "MKG Egg Farm, Mokhotlong, Lesotho  ·  Product of Lesotho", 3.3, BODY, WHITE)}
-  {t(22, 284, "Keep cool and dry, ideally refrigerated below 5 °C.", 3.3, BODY, WHITE, extra='font-style="italic"')}
-  {t(22, 289.5, "Cook until white and yolk are firm.", 3.3, BODY, WHITE, extra='font-style="italic"')}
+  {t(22, 268, f"{PHONE}   ·   {WEB}   ·   {EMAIL}", 3.5, BODY, WHITE, extra='font-feature-settings="\'tnum\'"')}
+  {t(22, 274.5, "MKG Egg Farm, Mokhotlong, Lesotho  ·  Product of Lesotho", 3.3, BODY, WHITE)}
+  {t(22, 281, "Keep cool and dry, ideally refrigerated below 5 °C.", 3.3, BODY, WHITE, extra='font-style="italic"')}
+  {t(22, 286.5, "Cook until white and yolk are firm.", 3.3, BODY, WHITE, extra='font-style="italic"')}
 
-  <rect x="160" y="267" width="54" height="25" rx="1.2" fill="{WHITE}"/>
-  {t(164, 273, "PACKED", 2.6, BODY, INK, ls=0.6)}
-  <line x1="164" y1="278.5" x2="210" y2="278.5" stroke="{INK}" stroke-opacity="0.25" stroke-width="0.3"/>
-  {t(164, 284, "BEST BEFORE", 2.6, BODY, INK, ls=0.6)}
-  <line x1="164" y1="289.5" x2="210" y2="289.5" stroke="{INK}" stroke-opacity="0.25" stroke-width="0.3"/>
+  <rect x="180" y="262" width="51" height="34" rx="1.2" fill="{WHITE}"/>
+  {t(184, 270, "PACKED", 2.6, BODY, INK, ls=0.6)}
+  <line x1="184" y1="277" x2="227" y2="277" stroke="{INK}" stroke-opacity="0.25" stroke-width="0.3"/>
+  {t(184, 284.5, "BEST BEFORE", 2.6, BODY, INK, ls=0.6)}
+  <line x1="184" y1="291.5" x2="227" y2="291.5" stroke="{INK}" stroke-opacity="0.25" stroke-width="0.3"/>
 
-  <rect x="220" y="267" width="62" height="25" rx="1.2" fill="{WHITE}"/>
-  <rect x="223" y="270" width="56" height="19" fill="none" stroke="{INK}" stroke-opacity="0.35" stroke-width="0.3" stroke-dasharray="1.2 1"/>
-  {t(251, 281, "EAN-13 barcode", 3, BODY, INK, "middle", extra='fill-opacity="0.55"')}
+  <!-- Barcode panel: holds a full-size (100 %) EAN-13, 37.29 x 25.93 mm incl. quiet zones -->
+  <rect x="237" y="262" width="45" height="34" rx="1.2" fill="{WHITE}"/>
+  <rect x="{BC_X}" y="{BC_Y}" width="{BC_W}" height="{BC_H}" fill="none" stroke="{INK}" stroke-opacity="0.35" stroke-width="0.3" stroke-dasharray="1.2 1"/>
+  {t(259.5, 278, "EAN-13 barcode", 3, BODY, INK, "middle", extra='fill-opacity="0.55"')}
+  {t(259.5, 282.5, "100 % · 37.3 × 25.9 mm", 2.4, BODY, INK, "middle", extra='fill-opacity="0.55"')}
 </g>
 </svg>
 '''
