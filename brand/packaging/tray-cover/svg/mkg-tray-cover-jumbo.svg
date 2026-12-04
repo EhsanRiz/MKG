@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="306mm" height="306mm" viewBox="0 0 306 306">
+<title>MKG Egg Farm — 30 Jumbo Eggs tray cover</title>
+<style>@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&amp;family=Lora:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap");</style>
+<defs>
+  <mask id="logo-break" maskUnits="userSpaceOnUse" x="0" y="0" width="320" height="340">
+    <rect width="320" height="340" fill="#fff"/>
+    <rect x="-10" y="132" width="340" height="110" fill="#000"/>
+  </mask>
+</defs>
+<rect width="306" height="306" fill="#f3f2f2"/>
+<g transform="translate(3 3)">
+
+  <!-- ── Top: brand + promise ───────────────────────── -->
+  
+  <g transform="translate(10 12) scale(0.26)">
+    <path d="M160 4C212 4 282 92 282 196C282 274 227 332 160 332C93 332 38 274 38 196C38 92 108 4 160 4Z"
+          fill="none" stroke="#b68235" stroke-width="3" mask="url(#logo-break)"/>
+    <text x="160" y="236" font-family="Cormorant Garamond, Garamond, serif" font-size="140" font-weight="400" fill="#201f1d" text-anchor="middle" letter-spacing="2.8" >MKG</text>
+    <text x="160" y="276" font-family="Lora, Georgia, serif" font-size="12" font-weight="400" fill="#201f1d" text-anchor="middle" letter-spacing="3.1" >EGG FARM</text>
+    <text x="160" y="298" font-family="Lora, Georgia, serif" font-size="9" font-weight="400" fill="#b68235" text-anchor="middle" letter-spacing="1.8" >MOKHOTLONG · LESOTHO</text>
+  </g>
+  <text x="22" y="118" font-family="Cormorant Garamond, Garamond, serif" font-size="12.5" font-weight="400" fill="#201f1d" text-anchor="start" letter-spacing="0" >Eggs from the</text>
+  <text x="22" y="132" font-family="Cormorant Garamond, Garamond, serif" font-size="12.5" font-weight="400" fill="#201f1d" text-anchor="start" letter-spacing="0" >roof of Africa.</text>
+  <line x1="22" y1="138.5" x2="52" y2="138.5" stroke="#b68235" stroke-width="0.6"/>
+  <text x="22" y="146" font-family="Lora, Georgia, serif" font-size="3.6" font-weight="400" fill="#201f1d" text-anchor="start" letter-spacing="0" >Collected daily, graded by hand and packed</text>
+  <text x="22" y="151.5" font-family="Lora, Georgia, serif" font-size="3.6" font-weight="400" fill="#201f1d" text-anchor="start" letter-spacing="0" >fresh in the Mokhotlong highlands.</text>
+
+  <!-- nutrition -->
+  <rect x="172" y="18" width="110" height="88.8" rx="1.5" fill="#fbfaf8" stroke="#b68235" stroke-width="0.5"/>
+  <text x="177" y="27" font-family="Lora, Georgia, serif" font-size="3.4" font-weight="600" fill="#201f1d" text-anchor="start" letter-spacing="0.6" >NUTRITIONAL INFORMATION</text>
+  <text x="177" y="33.5" font-family="Lora, Georgia, serif" font-size="3.2" font-weight="400" fill="#7d5411" text-anchor="start" letter-spacing="0" font-style="italic">Typical values per 100 g</text>
+  <line x1="177" y1="37" x2="277" y2="37" stroke="#201f1d" stroke-width="0.6"/>
+  <text x="177" y="42.0" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="start" letter-spacing="0" >Energy</text>
+  <text x="277" y="42.0" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="end" letter-spacing="0" font-feature-settings="'tnum'">602 kJ</text>
+  <line x1="177" y1="44.2" x2="277" y2="44.2" stroke="#201f1d" stroke-opacity="0.16" stroke-width="0.3"/>
+  <text x="177" y="49.199999999999996" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="start" letter-spacing="0" >Protein</text>
+  <text x="277" y="49.199999999999996" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="end" letter-spacing="0" font-feature-settings="'tnum'">12.6 g</text>
+  <line x1="177" y1="51.4" x2="277" y2="51.4" stroke="#201f1d" stroke-opacity="0.16" stroke-width="0.3"/>
+  <text x="177" y="56.4" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="start" letter-spacing="0" >Carbohydrate</text>
+  <text x="277" y="56.4" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="end" letter-spacing="0" font-feature-settings="'tnum'">0.7 g</text>
+  <line x1="177" y1="58.6" x2="277" y2="58.6" stroke="#201f1d" stroke-opacity="0.16" stroke-width="0.3"/>
+  <text x="181" y="63.599999999999994" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="start" letter-spacing="0" >of which sugars</text>
+  <text x="277" y="63.599999999999994" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="end" letter-spacing="0" font-feature-settings="'tnum'">0.4 g</text>
+  <line x1="177" y1="65.8" x2="277" y2="65.8" stroke="#201f1d" stroke-opacity="0.16" stroke-width="0.3"/>
+  <text x="177" y="70.8" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="start" letter-spacing="0" >Total fat</text>
+  <text x="277" y="70.8" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="end" letter-spacing="0" font-feature-settings="'tnum'">9.5 g</text>
+  <line x1="177" y1="73.0" x2="277" y2="73.0" stroke="#201f1d" stroke-opacity="0.16" stroke-width="0.3"/>
+  <text x="181" y="78.0" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="start" letter-spacing="0" >of which saturated</text>
+  <text x="277" y="78.0" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="end" letter-spacing="0" font-feature-settings="'tnum'">3.1 g</text>
+  <line x1="177" y1="80.2" x2="277" y2="80.2" stroke="#201f1d" stroke-opacity="0.16" stroke-width="0.3"/>
+  <text x="177" y="85.2" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="start" letter-spacing="0" >Cholesterol</text>
+  <text x="277" y="85.2" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="end" letter-spacing="0" font-feature-settings="'tnum'">372 mg</text>
+  <line x1="177" y1="87.4" x2="277" y2="87.4" stroke="#201f1d" stroke-opacity="0.16" stroke-width="0.3"/>
+  <text x="177" y="92.39999999999999" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="start" letter-spacing="0" >Dietary fibre</text>
+  <text x="277" y="92.39999999999999" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="end" letter-spacing="0" font-feature-settings="'tnum'">0 g</text>
+  <line x1="177" y1="94.6" x2="277" y2="94.6" stroke="#201f1d" stroke-opacity="0.16" stroke-width="0.3"/>
+  <text x="177" y="99.6" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="start" letter-spacing="0" >Sodium</text>
+  <text x="277" y="99.6" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#201f1d" text-anchor="end" letter-spacing="0" font-feature-settings="'tnum'">142 mg</text>
+
+  <!-- ── Grade field: highland ridge in the grade colour ── -->
+  <path d="M-3 182 L24 172 L48 178 L78 160 L104 170 L132 154 L160 165 L190 145 L214 157 L240 141 L266 153 L303 143" fill="none" stroke="#b68235" stroke-width="0.8" stroke-linejoin="round"/>
+  <path d="M-3 188.0 L24 178.0 L48 184.0 L78 166.0 L104 176.0 L132 160.0 L160 171.0 L190 151.0 L214 163.0 L240 147.0 L266 159.0 L303 149.0 L303 303 L-3 303 Z" fill="#2d2b2b"/>
+
+  <!-- the MKG hen, sitting on the highest peak -->
+  <g transform="translate(222 117.5) scale(0.3)">
+    <path d="M4 30L16 24C16 17 20 10 24 16C26 9 31 9 33 16C36 12 42 13 42 20C46 26 46 32 46 38C58 35 70 37 80 46C86 34 96 20 108 12C100 24 96 32 95 40C104 42 110 46 114 54C108 62 104 70 98 78C86 88 56 92 34 86C24 82 20 74 20 64C20 52 18 44 17 38C17 36 16 35 16 34ZM29.6 25a2.6 2.6 0 11-5.2 0 2.6 2.6 0 015.2 0z" fill="#7d5411" fill-rule="evenodd"/>
+  </g>
+
+  <text x="20" y="236" font-family="Cormorant Garamond, Garamond, serif" font-size="66" font-weight="400" fill="#fbfaf8" text-anchor="start" letter-spacing="-1" >30</text>
+  <text x="93" y="222" font-family="Cormorant Garamond, Garamond, serif" font-size="30" font-weight="400" fill="#fbfaf8" text-anchor="start" letter-spacing="0" >Jumbo</text>
+  <text x="94" y="242" font-family="Lora, Georgia, serif" font-size="4.6" font-weight="400" fill="#e1ad66" text-anchor="start" letter-spacing="1.4" >EGGS  ·  TRAY OF 30</text>
+  <text x="94" y="252" font-family="Lora, Georgia, serif" font-size="4.6" font-weight="400" fill="#fbfaf8" text-anchor="start" letter-spacing="0" font-feature-settings="'tnum'">66 g and over per egg</text>
+
+  <!-- grade badge -->
+  <circle cx="252" cy="214" r="23" fill="none" stroke="#e1ad66" stroke-width="1"/>
+  <circle cx="252" cy="214" r="20" fill="none" stroke="#e1ad66" stroke-width="0.35"/>
+  <text x="252" y="222" font-family="Cormorant Garamond, Garamond, serif" font-size="24" font-weight="400" fill="#fbfaf8" text-anchor="middle" letter-spacing="0" >J</text>
+  <text x="252" y="201.5" font-family="Lora, Georgia, serif" font-size="2.8" font-weight="400" fill="#e1ad66" text-anchor="middle" letter-spacing="1" >GRADE</text>
+
+  <line x1="22" y1="258" x2="282" y2="258" stroke="#e1ad66" stroke-width="0.4" stroke-opacity="0.7"/>
+
+  <!-- ── Footer: contacts, storage, date + barcode boxes ── -->
+  <text x="22" y="268" font-family="Lora, Georgia, serif" font-size="3.5" font-weight="400" fill="#fbfaf8" text-anchor="start" letter-spacing="0" font-feature-settings="'tnum'">+266 6288 9999   ·   mkgeggs.com   ·   phakisi@mkgeggs.com</text>
+  <text x="22" y="274.5" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#fbfaf8" text-anchor="start" letter-spacing="0" >MKG Egg Farm, Mokhotlong, Lesotho  ·  Product of Lesotho</text>
+  <text x="22" y="281" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#fbfaf8" text-anchor="start" letter-spacing="0" font-style="italic">Keep cool and dry, ideally refrigerated below 5 °C.</text>
+  <text x="22" y="286.5" font-family="Lora, Georgia, serif" font-size="3.3" font-weight="400" fill="#fbfaf8" text-anchor="start" letter-spacing="0" font-style="italic">Cook until white and yolk are firm.</text>
+
+  <rect x="180" y="262" width="51" height="34" rx="1.2" fill="#fbfaf8"/>
+  <text x="184" y="270" font-family="Lora, Georgia, serif" font-size="2.6" font-weight="400" fill="#201f1d" text-anchor="start" letter-spacing="0.6" >PACKED</text>
+  <line x1="184" y1="277" x2="227" y2="277" stroke="#201f1d" stroke-opacity="0.25" stroke-width="0.3"/>
+  <text x="184" y="284.5" font-family="Lora, Georgia, serif" font-size="2.6" font-weight="400" fill="#201f1d" text-anchor="start" letter-spacing="0.6" >BEST BEFORE</text>
+  <line x1="184" y1="291.5" x2="227" y2="291.5" stroke="#201f1d" stroke-opacity="0.25" stroke-width="0.3"/>
+
+  <!-- Barcode panel: holds a full-size (100 %) EAN-13, 37.29 x 25.93 mm incl. quiet zones -->
+  <rect x="237" y="262" width="45" height="34" rx="1.2" fill="#fbfaf8"/>
+  <rect x="240.855" y="266.035" width="37.29" height="25.93" fill="none" stroke="#201f1d" stroke-opacity="0.35" stroke-width="0.3" stroke-dasharray="1.2 1"/>
+  <text x="259.5" y="278" font-family="Lora, Georgia, serif" font-size="3" font-weight="400" fill="#201f1d" text-anchor="middle" letter-spacing="0" fill-opacity="0.55">EAN-13 barcode</text>
+  <text x="259.5" y="282.5" font-family="Lora, Georgia, serif" font-size="2.4" font-weight="400" fill="#201f1d" text-anchor="middle" letter-spacing="0" fill-opacity="0.55">100 % · 37.3 × 25.9 mm</text>
+</g>
+</svg>
